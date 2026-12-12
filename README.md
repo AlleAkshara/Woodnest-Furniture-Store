@@ -52,7 +52,7 @@ A modern, Flipkart-inspired furniture e-commerce platform built using React.js, 
 - npm
 - Unsplash API
 
-## 🎨 Theme & Design
+##  Theme & Design
 
 | **UI Element** | **Colour** | **Hex Code** |
 |---|---|---|
@@ -63,7 +63,7 @@ The application follows a clean, modern furniture-shopping design inspired by Fl
 
 Theme variables are maintained in `src/styles.css` using `--brand*` and `--beige` CSS variables.
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 **1. Clone the repository**
 
@@ -107,10 +107,6 @@ Vite development server runs at:
 Open your browser and visit:
 
 `http://localhost:5173`
-
-## 🔐 Login & Role Management
-
-The application provides a single login form for both customers and administrators. User roles are identified based on their email address.
 
 ## 🔐 Login & Role Management
 
@@ -169,10 +165,6 @@ Woodnest-Furniture-Store/
 - **Mounting & Unmounting** – Handle component lifecycle events and cleanup operations.
 - **REST API Integration** – Retrieve and manage application data through API requests.
 
-## 🖼️ Unique Product Photos (Optional)
-
-The project supports fetching unique product images using the Unsplash API.
-
 **1. Create an Unsplash API Key**
 
 Visit [Unsplash Developers](https://unsplash.com/developers), create a free application, and copy the Access Key.
@@ -201,7 +193,7 @@ To customise product images, update the search phrases in:
 
 `tools/photo-queries.json`
 
-## 🎯 Project Objective
+## Project Objective
 
 Woodnest aims to provide a seamless and user-friendly online furniture shopping experience while demonstrating practical implementation of modern React development concepts.
 
