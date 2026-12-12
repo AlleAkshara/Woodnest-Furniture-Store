@@ -1,0 +1,1116 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Aurelia Lounge Chair",
+      "category": "Chairs",
+      "price": 8499,
+      "oldPrice": 9999,
+      "stock": 7,
+      "tag": "Bestseller",
+      "description": "A sculptural accent chair with soft boucle upholstery and a solid ash-wood frame.",
+      "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "gallery": [
+        "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Marlow Coffee Table",
+      "category": "Tables",
+      "price": 5999,
+      "oldPrice": 6999,
+      "stock": 0,
+      "tag": "Sold out",
+      "description": "A warm walnut-finish coffee table with a clean, timeless silhouette.",
+      "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "gallery": [
+        "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sienna Three-Seater Sofa",
+      "category": "Sofas",
+      "price": 32999,
+      "oldPrice": 36999,
+      "stock": 4,
+      "tag": "New",
+      "description": "Deep, inviting cushions and a beautifully tailored neutral fabric make this sofa an everyday favourite.",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "gallery": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Forma Oak Dining Set",
+      "category": "Tables",
+      "price": 24999,
+      "oldPrice": 28999,
+      "stock": 6,
+      "tag": "Limited",
+      "description": "A considered dining set with natural oak tones and room for memorable gatherings.",
+      "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "gallery": [
+        "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Luna Bedside Table",
+      "category": "Storage",
+      "price": 4299,
+      "oldPrice": 4999,
+      "stock": 12,
+      "tag": "Popular",
+      "description": "Compact bedside storage with a soft-close drawer and understated details.",
+      "image": "https://images.unsplash.com/photo-1593194632872-3d19dab6e278?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "gallery": [
+        "https://images.unsplash.com/photo-1593194632872-3d19dab6e278?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Arlo Accent Chair",
+      "category": "Chairs",
+      "price": 7299,
+      "oldPrice": 8499,
+      "stock": 3,
+      "tag": "Few left",
+      "description": "A comfortable reading chair with a gently curved back and natural timber legs.",
+      "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "gallery": [
+        "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Mira Upholstered Bed",
+      "category": "Beds",
+      "price": 38999,
+      "oldPrice": 44999,
+      "stock": 5,
+      "tag": "New",
+      "description": "A calm upholstered bed with a softly rounded headboard and supportive solid frame.",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 33,
+      "gallery": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Solace King Bed",
+      "category": "Beds",
+      "price": 45999,
+      "oldPrice": 52999,
+      "stock": 3,
+      "tag": "Bestseller",
+      "description": "A spacious king bed finished in warm natural tones for restful evenings.",
+      "image": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 36,
+      "gallery": [
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Nora Two-Seater Sofa",
+      "category": "Sofas",
+      "price": 27999,
+      "oldPrice": 31999,
+      "stock": 7,
+      "tag": "Popular",
+      "description": "A compact two-seater sofa with deep cushions and textured neutral upholstery.",
+      "image": "https://images.unsplash.com/photo-1613685302957-3a6fc45346ef?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.7,
+      "reviewCount": 39,
+      "gallery": [
+        "https://images.unsplash.com/photo-1613685302957-3a6fc45346ef?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1775029676739-86443af4010d?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cove Modular Sofa",
+      "category": "Sofas",
+      "price": 54999,
+      "oldPrice": 62999,
+      "stock": 2,
+      "tag": "Limited",
+      "description": "A versatile modular sofa designed for relaxed, flexible living.",
+      "image": "https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 42,
+      "gallery": [
+        "https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1698936061086-2bf99c7b9fc5?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Elio Lounge Chair",
+      "category": "Chairs",
+      "price": 9499,
+      "oldPrice": 10999,
+      "stock": 9,
+      "tag": "New",
+      "description": "A supportive lounge chair with a sculpted profile and natural finish.",
+      "image": "https://images.unsplash.com/photo-1586158291800-2665f07bba79?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 45,
+      "gallery": [
+        "https://images.unsplash.com/photo-1586158291800-2665f07bba79?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1605702098590-d552a98dc93d?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Wren Dining Chair",
+      "category": "Chairs",
+      "price": 6499,
+      "oldPrice": 7499,
+      "stock": 11,
+      "tag": "Popular",
+      "description": "A clean-lined dining chair made for everyday meals and long conversations.",
+      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.7,
+      "reviewCount": 48,
+      "gallery": [
+        "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Oakline Dining Table",
+      "category": "Tables",
+      "price": 18999,
+      "oldPrice": 21999,
+      "stock": 4,
+      "tag": "Bestseller",
+      "description": "A solid-look dining table with a warm oak finish and generous surface.",
+      "image": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 51,
+      "gallery": [
+        "https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1758977404039-6e834be8eca8?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Pebble Side Table",
+      "category": "Tables",
+      "price": 3999,
+      "oldPrice": 4699,
+      "stock": 15,
+      "tag": "New",
+      "description": "A rounded side table that brings a gentle sculptural touch to any room.",
+      "image": "https://images.unsplash.com/photo-1611486212355-d276af4581c0?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 54,
+      "gallery": [
+        "https://images.unsplash.com/photo-1611486212355-d276af4581c0?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Haven Bookshelf",
+      "category": "Storage",
+      "price": 12999,
+      "oldPrice": 14999,
+      "stock": 6,
+      "tag": "Popular",
+      "description": "Open shelving with a simple profile for books, objects and keepsakes.",
+      "image": "https://images.unsplash.com/photo-1593430980369-68efc5a5eb34?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.7,
+      "reviewCount": 57,
+      "gallery": [
+        "https://images.unsplash.com/photo-1593430980369-68efc5a5eb34?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1603058817990-2b9a9abbce86?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Rowan Wardrobe",
+      "category": "Storage",
+      "price": 32999,
+      "oldPrice": 37999,
+      "stock": 2,
+      "tag": "Limited",
+      "description": "A practical wardrobe with generous storage and understated detailing.",
+      "image": "https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 60,
+      "gallery": [
+        "https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1782730951536-d81badeca960?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Milo TV Unit",
+      "category": "Storage",
+      "price": 15999,
+      "oldPrice": 18999,
+      "stock": 5,
+      "tag": "Bestseller",
+      "description": "A low-profile media unit with clean lines and useful concealed storage.",
+      "image": "https://images.unsplash.com/photo-1621431968395-aa88d785ef9a?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 63,
+      "gallery": [
+        "https://images.unsplash.com/photo-1621431968395-aa88d785ef9a?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1774716925888-190de2471de2?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Linen Floor Lamp",
+      "category": "Décor",
+      "price": 5499,
+      "oldPrice": 6299,
+      "stock": 8,
+      "tag": "New",
+      "description": "A warm ambient floor lamp with a soft linen shade.",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.7,
+      "reviewCount": 66,
+      "gallery": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1675767528117-963ce219b52a?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Arc Table Lamp",
+      "category": "Décor",
+      "price": 2499,
+      "oldPrice": 2999,
+      "stock": 14,
+      "tag": "Popular",
+      "description": "A compact table lamp that adds a gentle glow to bedside and reading corners.",
+      "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 69,
+      "gallery": [
+        "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1580130281320-0ef0754f2bf7?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Terra Ceramic Vase",
+      "category": "Décor",
+      "price": 1299,
+      "oldPrice": 1599,
+      "stock": 20,
+      "tag": "New",
+      "description": "A tactile ceramic accent for shelves, consoles and dining tables.",
+      "image": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=85",
+      "rating": 4.5,
+      "reviewCount": 72,
+      "gallery": [
+        "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&fit=crop&w=1000&q=85"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Olive Velvet Chesterfield",
+      "category": "Sofas",
+      "price": 41999,
+      "oldPrice": 49999,
+      "stock": 5,
+      "description": "Deep-buttoned olive velvet with plush cushions and turned walnut legs — a statement for the living room.",
+      "image": "https://images.unsplash.com/photo-1759647020668-648cd90ddce4?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 46,
+      "gallery": [
+        "https://images.unsplash.com/photo-1759647020668-648cd90ddce4?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Premium"
+    },
+    {
+      "id": 22,
+      "name": "Blush Velvet Loveseat",
+      "category": "Sofas",
+      "price": 21999,
+      "oldPrice": 26999,
+      "stock": 9,
+      "description": "A compact two-seater in soft blush velvet. Perfect for apartments, reading nooks and bedrooms.",
+      "image": "https://images.unsplash.com/photo-1512212621149-107ffe572d2f?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 20,
+      "gallery": [
+        "https://images.unsplash.com/photo-1512212621149-107ffe572d2f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 23,
+      "name": "Navy Cloud Sofa",
+      "category": "Sofas",
+      "price": 36999,
+      "oldPrice": 42999,
+      "stock": 6,
+      "description": "Generously padded three-seater in a hard-wearing navy weave. Sink in and stay a while.",
+      "image": "https://images.unsplash.com/photo-1699901524286-41a46a4cd5c8?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 32,
+      "gallery": [
+        "https://images.unsplash.com/photo-1699901524286-41a46a4cd5c8?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Bestseller"
+    },
+    {
+      "id": 24,
+      "name": "Sage Linen Platform Bed",
+      "category": "Beds",
+      "price": 42999,
+      "oldPrice": 49999,
+      "stock": 4,
+      "description": "A low platform bed with a quilted sage linen headboard and solid wood frame, queen size.",
+      "image": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 22,
+      "gallery": [
+        "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 25,
+      "name": "Grey Tufted Queen Bed",
+      "category": "Beds",
+      "price": 34999,
+      "oldPrice": 39999,
+      "stock": 7,
+      "description": "Classic button-tufted headboard in dove grey with a sturdy, silent slatted base.",
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.7,
+      "reviewCount": 62,
+      "gallery": [
+        "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 26,
+      "name": "Cloud Kids House Bed",
+      "category": "Kids",
+      "price": 18999,
+      "oldPrice": 22999,
+      "stock": 6,
+      "description": "A playful house-shaped bed with safety rails that turns bedtime into an adventure.",
+      "image": "https://images.unsplash.com/photo-1771862956412-6ce9a725eb22?auto=format&fit=crop&w=900&q=85",
+      "rating": 4,
+      "reviewCount": 119,
+      "gallery": [
+        "https://images.unsplash.com/photo-1771862956412-6ce9a725eb22?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 27,
+      "name": "Adventure Bunk Bed",
+      "category": "Kids",
+      "price": 29999,
+      "oldPrice": 34999,
+      "stock": 3,
+      "description": "Solid wood bunk bed with a side ladder and guard rails. Saves space, doubles the fun.",
+      "image": "https://images.unsplash.com/photo-1721395288477-b546804ce392?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 69,
+      "gallery": [
+        "https://images.unsplash.com/photo-1721395288477-b546804ce392?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Limited"
+    },
+    {
+      "id": 28,
+      "name": "Rainbow Kids Study Table",
+      "category": "Kids",
+      "price": 6999,
+      "oldPrice": 8499,
+      "stock": 14,
+      "description": "A bright, child-height desk with a smooth wipe-clean top for homework and crafts.",
+      "image": "https://images.unsplash.com/photo-1763478958800-3a2a6321f645?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 116,
+      "gallery": [
+        "https://images.unsplash.com/photo-1763478958800-3a2a6321f645?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Toy Storage Bench",
+      "category": "Kids",
+      "price": 5499,
+      "oldPrice": 6499,
+      "stock": 18,
+      "description": "Three roomy drawers under a cushioned seat — tidy toys, happy parents.",
+      "image": "https://images.unsplash.com/photo-1769690399035-2f4e60edf2ea?auto=format&fit=crop&w=900&q=85",
+      "rating": 4,
+      "reviewCount": 39,
+      "gallery": [
+        "https://images.unsplash.com/photo-1769690399035-2f4e60edf2ea?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 30,
+      "name": "Cane Back Dining Chair",
+      "category": "Chairs",
+      "price": 4999,
+      "oldPrice": 5999,
+      "stock": 16,
+      "description": "Hand-woven cane backrest with a cushioned seat and an oak finish frame.",
+      "image": "https://images.unsplash.com/photo-1699588772787-1eed3b726e0a?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.8,
+      "reviewCount": 23,
+      "gallery": [
+        "https://images.unsplash.com/photo-1699588772787-1eed3b726e0a?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1650476524564-f94dc9669067?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Bestseller"
+    },
+    {
+      "id": 31,
+      "name": "Teal Velvet Armchair",
+      "category": "Chairs",
+      "price": 11999,
+      "oldPrice": 13999,
+      "stock": 8,
+      "description": "A rounded armchair in rich teal velvet with tapered wooden legs.",
+      "image": "https://images.unsplash.com/photo-1634712282287-14ed57b9cc89?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.5,
+      "reviewCount": 109,
+      "gallery": [
+        "https://images.unsplash.com/photo-1634712282287-14ed57b9cc89?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1759722667456-71e7bfd118b2?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Walnut Slat Dining Chair",
+      "category": "Chairs",
+      "price": 5299,
+      "oldPrice": 6299,
+      "stock": 2,
+      "description": "A slatted walnut-finish chair with a comfortable padded seat. Sold individually.",
+      "image": "https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=900&q=85",
+      "rating": 4,
+      "reviewCount": 64,
+      "gallery": [
+        "https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Few left"
+    },
+    {
+      "id": 33,
+      "name": "ErgoMesh Office Chair",
+      "category": "Office",
+      "price": 9999,
+      "oldPrice": 12999,
+      "stock": 12,
+      "description": "Breathable mesh back, lumbar support, height-adjustable seat and smooth-rolling castors.",
+      "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=900&q=85",
+      "rating": 4,
+      "reviewCount": 42,
+      "gallery": [
+        "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Bestseller"
+    },
+    {
+      "id": 34,
+      "name": "Writer's Study Desk",
+      "category": "Office",
+      "price": 14999,
+      "oldPrice": 17999,
+      "stock": 7,
+      "description": "A clean oak-finish desk with a two-drawer pedestal and cable-friendly top.",
+      "image": "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.2,
+      "reviewCount": 44,
+      "gallery": [
+        "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1623177623442-979c1e42c255?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Corner Workstation Pro",
+      "category": "Office",
+      "price": 21999,
+      "oldPrice": 25999,
+      "stock": 4,
+      "description": "An L-shaped desk with a roomy surface for dual monitors and a built-in drawer unit.",
+      "image": "https://images.unsplash.com/photo-1777896193454-8b4863264f0b?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.4,
+      "reviewCount": 86,
+      "gallery": [
+        "https://images.unsplash.com/photo-1777896193454-8b4863264f0b?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 36,
+      "name": "Office Drawer Cabinet",
+      "category": "Office",
+      "price": 12499,
+      "oldPrice": 14999,
+      "stock": 6,
+      "description": "Four deep drawers keep files and supplies out of sight. Brass-finish pulls.",
+      "image": "https://images.unsplash.com/photo-1772567732956-08e173d62f49?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.4,
+      "reviewCount": 54,
+      "gallery": [
+        "https://images.unsplash.com/photo-1772567732956-08e173d62f49?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Carrara Round Dining Table",
+      "category": "Tables",
+      "price": 26999,
+      "oldPrice": 31999,
+      "stock": 5,
+      "description": "A marble-look round top on a sculpted brass pedestal. Seats four comfortably.",
+      "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 56,
+      "gallery": [
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1594000311835-6d564e5a46b3?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Premium"
+    },
+    {
+      "id": 38,
+      "name": "Nesting Side Tables (Set of 2)",
+      "category": "Tables",
+      "price": 6499,
+      "oldPrice": 7999,
+      "stock": 13,
+      "description": "Two stacking tables in warm oak — pull them apart when guests arrive.",
+      "image": "https://images.unsplash.com/photo-1592991694176-3878d223a0f7?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 24,
+      "gallery": [
+        "https://images.unsplash.com/photo-1592991694176-3878d223a0f7?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1611486212557-88be5ff6f941?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 39,
+      "name": "Studio Coffee Table",
+      "category": "Tables",
+      "price": 7999,
+      "oldPrice": 9499,
+      "stock": 9,
+      "description": "A low oak coffee table with a lower shelf for books and magazines.",
+      "image": "https://images.unsplash.com/photo-1777513538143-8525eb3943f6?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.5,
+      "reviewCount": 60,
+      "gallery": [
+        "https://images.unsplash.com/photo-1777513538143-8525eb3943f6?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1758565811033-84d1365000c6?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Halo Round Side Table",
+      "category": "Tables",
+      "price": 3499,
+      "oldPrice": 4299,
+      "stock": 0,
+      "description": "A petite round side table in matte sage with splayed legs.",
+      "image": "https://images.unsplash.com/photo-1759262151001-3f8841d02ce1?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.4,
+      "reviewCount": 117,
+      "gallery": [
+        "https://images.unsplash.com/photo-1759262151001-3f8841d02ce1?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Aria Chest of Drawers",
+      "category": "Storage",
+      "price": 16999,
+      "oldPrice": 19999,
+      "stock": 6,
+      "description": "Four spacious drawers with soft-close runners and brass-finish pulls.",
+      "image": "https://images.unsplash.com/photo-1579283111509-855c7eea1c49?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 127,
+      "gallery": [
+        "https://images.unsplash.com/photo-1579283111509-855c7eea1c49?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1786953835509-950e265ed7c8?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Slim Shoe Rack Cabinet",
+      "category": "Storage",
+      "price": 5999,
+      "oldPrice": 7499,
+      "stock": 15,
+      "description": "Holds up to 12 pairs in a slim footprint — ideal for narrow entryways.",
+      "image": "https://images.unsplash.com/photo-1786886382297-b3d20435bc20?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.5,
+      "reviewCount": 124,
+      "gallery": [
+        "https://images.unsplash.com/photo-1786886382297-b3d20435bc20?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1612908317776-a3afde8232fa?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Scholar Bookcase",
+      "category": "Storage",
+      "price": 13999,
+      "oldPrice": 16999,
+      "stock": 8,
+      "description": "Four open shelves with a sturdy back panel. Books, plants and curiosities welcome.",
+      "image": "https://images.unsplash.com/photo-1545696648-86c761bc5410?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 71,
+      "gallery": [
+        "https://images.unsplash.com/photo-1545696648-86c761bc5410?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1602722053020-af31042989d5?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 44,
+      "name": "Haveli Two-Door Wardrobe",
+      "category": "Storage",
+      "price": 28999,
+      "oldPrice": 33999,
+      "stock": 4,
+      "description": "Spacious wardrobe with a hanging rail, shelves and brass handles.",
+      "image": "https://images.unsplash.com/photo-1643949914877-b20f30792c1e?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 70,
+      "gallery": [
+        "https://images.unsplash.com/photo-1643949914877-b20f30792c1e?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1672137233327-37b0c1049e77?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Entertainment Media Unit",
+      "category": "Storage",
+      "price": 17999,
+      "oldPrice": 20999,
+      "stock": 7,
+      "description": "A low-slung media console with three compartments and cable management.",
+      "image": "https://images.unsplash.com/photo-1781032392300-ed3bdf78ef4c?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 84,
+      "gallery": [
+        "https://images.unsplash.com/photo-1781032392300-ed3bdf78ef4c?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 46,
+      "name": "Entryway Storage Bench",
+      "category": "Storage",
+      "price": 7499,
+      "oldPrice": 8999,
+      "stock": 10,
+      "description": "A padded bench with room beneath for shoes and bags.",
+      "image": "https://images.unsplash.com/photo-1781032044213-571bc1faa592?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.4,
+      "reviewCount": 95,
+      "gallery": [
+        "https://images.unsplash.com/photo-1781032044213-571bc1faa592?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1609799545166-347a5ba518cc?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Globe Brass Pendant",
+      "category": "Lighting",
+      "price": 3999,
+      "oldPrice": 4999,
+      "stock": 20,
+      "description": "A domed pendant in warm brass finish that throws a soft, flattering glow.",
+      "image": "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 81,
+      "gallery": [
+        "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1589173956121-8891103b66b0?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Bestseller"
+    },
+    {
+      "id": 48,
+      "name": "Rattan Woven Pendant",
+      "category": "Lighting",
+      "price": 4499,
+      "oldPrice": 5499,
+      "stock": 14,
+      "description": "Hand-woven rattan shade that casts beautiful patterned shadows.",
+      "image": "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.5,
+      "reviewCount": 26,
+      "gallery": [
+        "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 49,
+      "name": "Tripod Floor Lamp",
+      "category": "Lighting",
+      "price": 6299,
+      "oldPrice": 7499,
+      "stock": 11,
+      "description": "Wooden tripod legs with a linen drum shade. Scandinavian calm in a corner.",
+      "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 115,
+      "gallery": [
+        "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1630578877871-1a2f9d372fd2?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Midnight Table Lamp",
+      "category": "Lighting",
+      "price": 2799,
+      "oldPrice": 3499,
+      "stock": 22,
+      "description": "A ceramic-look navy base with a warm linen shade — great for bedsides.",
+      "image": "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 95,
+      "gallery": [
+        "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1585128719715-46776b56a0d1?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Studio Floor Lamp",
+      "category": "Lighting",
+      "price": 4999,
+      "oldPrice": 5999,
+      "stock": 9,
+      "description": "A slim black stem and a wide shade for generous, even light.",
+      "image": "https://images.unsplash.com/photo-1759647020559-2f91a4290ae4?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 133,
+      "gallery": [
+        "https://images.unsplash.com/photo-1759647020559-2f91a4290ae4?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1673939859210-23d8444237ff?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Arch Full-Length Mirror",
+      "category": "Décor",
+      "price": 8999,
+      "oldPrice": 10999,
+      "stock": 6,
+      "description": "A tall arched mirror with a slim brass frame. Opens up any room.",
+      "image": "https://images.unsplash.com/photo-1617228206053-477863025d9c?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 27,
+      "gallery": [
+        "https://images.unsplash.com/photo-1617228206053-477863025d9c?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 53,
+      "name": "Brass Rim Wall Clock",
+      "category": "Décor",
+      "price": 2299,
+      "oldPrice": 2899,
+      "stock": 24,
+      "description": "A silent-sweep clock with a crisp dial and a matte black rim.",
+      "image": "https://images.unsplash.com/photo-1522527829109-5605383a51dc?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 88,
+      "gallery": [
+        "https://images.unsplash.com/photo-1522527829109-5605383a51dc?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Monstera Terracotta Planter",
+      "category": "Décor",
+      "price": 1999,
+      "oldPrice": 2499,
+      "stock": 30,
+      "description": "A hand-finished terracotta pot with a lush monstera. Brings the outdoors in.",
+      "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 97,
+      "gallery": [
+        "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 55,
+      "name": "Boho Woven Wall Hanging",
+      "category": "Décor",
+      "price": 2699,
+      "oldPrice": 3299,
+      "stock": 16,
+      "description": "Hand-woven cotton hanging in earthy tones on a solid wood rod.",
+      "image": "https://images.unsplash.com/photo-1690310588492-fc8f92bff323?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.5,
+      "reviewCount": 124,
+      "gallery": [
+        "https://images.unsplash.com/photo-1690310588492-fc8f92bff323?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Wildflower Ceramic Vase",
+      "category": "Décor",
+      "price": 1499,
+      "oldPrice": 1899,
+      "stock": 22,
+      "description": "A curvy glazed vase — gorgeous with dried or fresh wildflowers.",
+      "image": "https://images.unsplash.com/photo-1775644933601-db1a82ac709a?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.1,
+      "reviewCount": 31,
+      "gallery": [
+        "https://images.unsplash.com/photo-1775644933601-db1a82ac709a?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1597696929736-6d13bed8e6a8?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Hand-Tufted Wool Rug (6×9)",
+      "category": "Rugs",
+      "price": 12999,
+      "oldPrice": 15999,
+      "stock": 8,
+      "description": "Soft hand-tufted wool in a calming green-and-cream geometric pattern.",
+      "image": "https://images.unsplash.com/photo-1572123979839-3749e9973aba?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.8,
+      "reviewCount": 129,
+      "gallery": [
+        "https://images.unsplash.com/photo-1572123979839-3749e9973aba?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Bestseller"
+    },
+    {
+      "id": 58,
+      "name": "Jute Round Rug",
+      "category": "Rugs",
+      "price": 8999,
+      "oldPrice": 10999,
+      "stock": 10,
+      "description": "A natural-fibre round rug with a textured weave. Great under dining tables.",
+      "image": "https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.6,
+      "reviewCount": 24,
+      "gallery": [
+        "https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Kilim Hallway Runner",
+      "category": "Rugs",
+      "price": 6999,
+      "oldPrice": 8499,
+      "stock": 11,
+      "description": "A flat-weave runner in terracotta tones for halls and kitchens.",
+      "image": "https://images.unsplash.com/photo-1608724553456-89e963624dbb?auto=format&fit=crop&w=900&q=85",
+      "rating": 4,
+      "reviewCount": 87,
+      "gallery": [
+        "https://images.unsplash.com/photo-1608724553456-89e963624dbb?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "New"
+    },
+    {
+      "id": 60,
+      "name": "Teak Sun Lounger",
+      "category": "Outdoor",
+      "price": 22999,
+      "oldPrice": 26999,
+      "stock": 5,
+      "description": "Weather-treated teak with an adjustable back and a quick-dry cushion.",
+      "image": "https://images.unsplash.com/photo-1766603636766-1f4662469448?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.5,
+      "reviewCount": 122,
+      "gallery": [
+        "https://images.unsplash.com/photo-1766603636766-1f4662469448?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Premium"
+    },
+    {
+      "id": 61,
+      "name": "Garden Parasol",
+      "category": "Outdoor",
+      "price": 7999,
+      "oldPrice": 9499,
+      "stock": 11,
+      "description": "A 2.7 m UV-protected parasol with a tilt mechanism and a weighted base.",
+      "image": "https://images.unsplash.com/photo-1769502963760-ea942f2d1fe7?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.2,
+      "reviewCount": 106,
+      "gallery": [
+        "https://images.unsplash.com/photo-1769502963760-ea942f2d1fe7?auto=format&fit=crop&w=900&q=85"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Bistro Table & Chairs Set",
+      "category": "Outdoor",
+      "price": 15999,
+      "oldPrice": 18999,
+      "stock": 5,
+      "description": "A powder-coated metal bistro set for two. Perfect for balconies and patios.",
+      "image": "https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.7,
+      "reviewCount": 96,
+      "gallery": [
+        "https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?auto=format&fit=crop&w=900&q=85",
+        "https://images.unsplash.com/photo-1773701626702-a1915d8adb65?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Popular"
+    },
+    {
+      "id": 63,
+      "name": "Rattan Swing Chair",
+      "category": "Outdoor",
+      "price": 18499,
+      "oldPrice": 21999,
+      "stock": 4,
+      "description": "A hanging egg chair in woven rattan with a plush cushion. Hanging kit included.",
+      "image": "https://images.unsplash.com/photo-1766603636772-52b1273c655d?auto=format&fit=crop&w=900&q=85",
+      "rating": 4,
+      "reviewCount": 126,
+      "gallery": [
+        "https://images.unsplash.com/photo-1766603636772-52b1273c655d?auto=format&fit=crop&w=900&q=85"
+      ],
+      "tag": "Limited"
+    },
+    {
+      "id": 64,
+      "name": "Woven Garden Hammock",
+      "category": "Outdoor",
+      "price": 4999,
+      "oldPrice": 5999,
+      "stock": 14,
+      "description": "A breathable cotton hammock with sturdy wooden stands.",
+      "image": "https://images.unsplash.com/photo-1773179656433-9b43c389f0c0?auto=format&fit=crop&w=900&q=85",
+      "rating": 4.3,
+      "reviewCount": 37,
+      "gallery": [
+        "https://images.unsplash.com/photo-1773179656433-9b43c389f0c0?auto=format&fit=crop&w=900&q=85"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "WN53674958",
+      "name": "Akshara",
+      "email": "aksharaalle23@gmail.com",
+      "phone": "8317611635",
+      "address": "ghjkl;ol,kumyjnbv",
+      "city": "hyderabad",
+      "pincode": "506356",
+      "payment": "Cash on Delivery",
+      "items": [
+        {
+          "id": 62,
+          "name": "Bistro Table & Chairs Set",
+          "image": "https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?auto=format&fit=crop&w=900&q=85",
+          "price": 15999,
+          "oldPrice": 18999,
+          "qty": 1,
+          "category": "Outdoor"
+        },
+        {
+          "id": 59,
+          "name": "Kilim Hallway Runner",
+          "image": "https://images.unsplash.com/photo-1608724553456-89e963624dbb?auto=format&fit=crop&w=900&q=85",
+          "price": 6999,
+          "oldPrice": 8499,
+          "qty": 1,
+          "category": "Rugs"
+        },
+        {
+          "id": 56,
+          "name": "Wildflower Ceramic Vase",
+          "image": "https://images.unsplash.com/photo-1775644933601-db1a82ac709a?auto=format&fit=crop&w=900&q=85",
+          "price": 1499,
+          "oldPrice": 1899,
+          "qty": 2,
+          "category": "Décor"
+        },
+        {
+          "id": 53,
+          "name": "Brass Rim Wall Clock",
+          "image": "https://images.unsplash.com/photo-1522527829109-5605383a51dc?auto=format&fit=crop&w=900&q=85",
+          "price": 2299,
+          "oldPrice": 2899,
+          "qty": 1,
+          "category": "Décor"
+        },
+        {
+          "id": 1,
+          "name": "Aurelia Lounge Chair",
+          "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=85",
+          "price": 8499,
+          "oldPrice": 9999,
+          "qty": 1,
+          "category": "Chairs"
+        }
+      ],
+      "subtotal": 36794,
+      "delivery": 0,
+      "total": 36794,
+      "status": "Cancelled",
+      "date": "2026-12-12T05:34:34.941Z",
+      "timeline": [
+        {
+          "status": "Order Placed",
+          "at": "2026-12-12T05:34:34.941Z"
+        },
+        {
+          "status": "Cancelled",
+          "at": "2026-12-12T05:46:21.892Z"
+        }
+      ]
+    }
+  ],
+  "returns": []
+}
